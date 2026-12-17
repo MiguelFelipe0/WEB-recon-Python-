@@ -1,7 +1,4 @@
-# WEB-recon-Python
-
 # Ferramenta Web Recon (Python)
-
 
 Ferramenta de reconhecimento e enumeração automatizada desenvolvida em Python puro, utilizando apenas bibliotecas nativas (`socket`, `urllib.request` e `sys`).
 
