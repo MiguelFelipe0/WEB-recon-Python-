@@ -27,4 +27,4 @@ Ao estruturar este código, busquei resolver e demonstrar quatro pontos essencia
 
 **AVISO**
 
-Este projeto foi desenvolvido exclusivamente para fins educacionais e prática em ambientes de laboratório controlados e devidamente autorizados. O uso desta ferramenta contra alvos sem permissão explícita é ilegal.
+Este projeto foi desenvolvido exclusivamente para fins educacionais e prática em ambientes de laboratório local controlado.
